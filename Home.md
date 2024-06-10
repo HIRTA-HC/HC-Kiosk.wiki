@@ -1,0 +1,155 @@
+# HIRTA Kiosk
+
+<a name="readme-top"></a>
+
+
+
+<!-- PROJECT LOGO -->
+<br />
+<div align="center">
+
+  <h3 align="center">HIRTA Kiosk</h3>
+
+  <p align="center">
+    Documentation for Health Connector's Wayfinding Kiosk interface and backend.
+    <br />
+    <a href="https://github.com/HIRTA-HC/hirta-kiosk"><strong>Explore the docs »</strong></a>
+    <br />
+  </p>
+</div>
+
+
+
+<!-- TABLE OF CONTENTS -->
+<details>
+  <summary>Table of Contents</summary>
+  <ol>
+    <li>
+      <a href="#about-the-project">Product Overview</a>
+      <ul>
+        <li><a href="#focus-of-the-product">Focus of the Product</a></li>
+        <li><a href="#dev-community">Dev Community</a></li>
+        <li><a href="#stakeholders">Project Stakeholders</a></li>
+      </ul>
+    </li>
+    <li>
+      <a href="#product-design">Product Design</a>
+      <ul>
+        <li><a href="#data-access">Data Access</a></li>
+        <li><a href="#data-management">Data Management</a></li>
+        <li><a href="#data-storage">Data Storage</a></li>
+        <li><a href="#user-interface">User Interface</a></li>
+      </ul>
+    </li>
+    <li><a href="#tech-stack">Tech Stack</a></li>
+    <li><a href="#deployment">Deployment</a></li>
+      <ul>
+        <li><a href="#software-environment">Software Environment</a></li>
+        <li><a href="#hardware">Hardware</a></li>
+        <li><a href="#cloud-infrastructure">Cloud Infrastructure</a></li>
+      </ul>
+    <!-- <li><a href="#contributing">Contributing</a></li>
+    <li><a href="#license">License</a></li> -->
+    <li><a href="#reference-links">Reference Links</a></li>
+    <!-- <li><a href="#acknowledgments">Acknowledgments</a></li> -->
+  </ol>
+</details>
+
+<!-- ABOUT THE PROJECT -->
+## Product Overview
+
+
+### Focus of the Product
+
+The Heart of Iowa Regional Transit Agency (HIRTA) was awarded a Phase 2 agreement of the ITS4US Program for its proposed concept “Health Connector for the Most Vulnerable: An Inclusive Mobility Experience from Beginning to End” (Health Connector) by the United States Department of Transportation (USDOT). The goal of this project is to implement a scalable and replicable solution that enables inclusive access to non-emergency medical transportation for all underserved populations and their caregivers by resolving transportation access barriers with the use of advanced technologies
+
+Health Connector is an innovative solution that will address various bottlenecks associated with transportation access to healthcare for HIRTA communities. Some of these challenges are key reasons behind missed appointments or the unacceptable level of preventive or as-needed healthcare in the HIRTA service area. 
+
+The HIRTA Kiosk is an open-source product that allows patients to book transportation from a healthcare appointment through health connector and check on their ride status via a physical kiosk located within the healthcare facility. This product includes both a user interface and backend software that interfaces with HIRTA's transportation management system (MOD Platform TMS) API. The purpose of this product is to provide an alternative method for booking rides from a healthcare appointment for travelers that may not have access to the Health Connector application.
+
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
+
+### Dev Community
+
+The following vendors were involved in the deployment of this product:
+
+* [Via](https://ridewithvia.com/): Provider of the transportation management software (MOD Platform TMS) used by HIRTA for booking and managing ride operations.
+
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
+
+### Stakeholders
+
+The intended audience for this middleware product includes, but is not limited to, transit operators, transit funders, healthcare providers, Medicaid, and healthcare transportation providers.
+
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
+
+<!-- GETTING STARTED -->
+## Product Design
+
+### Data Access
+
+The kiosk accesses rider and trip data through the MOD Platform TMS API. Steps to access this APIs and further documentation are described below.
+
+#### Via
+
+The [ViaAPI](https://developer.ridewithvia.com/) is used to book and manage rides (the TMS) received via the middleware and originally from Lyft. The process for gaining access to this API includes:
+
+1. Open a ticket with Via support for credentials for authentication for OAuth2, access to the Via Operations Center (VOC) and Via's Postman collection of the ViaAPI endpoints
+2. Authenticate using OAuth2 with ViaAPI.
+3. Provide secure URL for webhooks to receive status change updates and set up a listener port for the URL.
+4. Get access to the VOC for testing API calls and status updates.
+
+### Data Management & Storage
+
+The diagram below details how data is managed and stored in AWS.
+
+### User Interface
+
+## Tech Stack
+
+This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 16.1.1.
+
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
+
+## Deployment
+
+### Software Environment
+
+### Development server
+Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The application will automatically reload if you change any of the source files.
+
+### Code scaffolding
+Run `ng generate component component-name` to generate a new component. You can also use `ng generate directive|pipe|service|class|guard|interface|enum|module`.
+
+### Build
+Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory.
+
+### Further help
+To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI Overview and Command Reference](https://angular.io/cli) page.
+
+### Hardware
+
+The Wayfinding Kiosk implemented was procured through [Redyref](https://redyref.com/) with the following specifications:
+
+* Model Name: T-Flex
+* Model Number: TFLEX
+* Construction: High Grade Steel Construction
+* Active Display Area: 22" Landscape Orientation
+* Native Resolution: 1920 x 1080
+* Power Requirements: 120V - 15 Amp Circuit
+* Weight: 45.5 - 86.4 lbs.
+* Warranty: 1 year
+* Included Components: 22" Display (Windows OS, 4GB RAM, 250 SSD)
+* Environment: Indoor Rated
+
+### Cloud Infrastructure
+
+## Reference Links
+
+HIRTA ITS4US: [https://www.ridehirta.com/its4us](https://www.ridehirta.com/its4us)
+
+Health Connector Site: [https://www.transithealthconnector.org](https://www.transithealthconnector.org)
+
+USDOT ITS4US: [https://www.its.dot.gov/its4us/index.htm](https://www.its.dot.gov/its4us/index.htm)
+
+
