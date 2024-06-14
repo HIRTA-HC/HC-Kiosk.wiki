@@ -148,6 +148,7 @@ The Wayfinding Kiosk implemented was procured through [Redyref](https://redyref.
 * Environment: Indoor Rated
 
 ### Cloud Infrastructure
+The Kiosk is hosted within the MOD-Medicaid AWS environment which is detailed in the table below.
 
 <img width="398" alt="cloud-services" src="https://github.com/HIRTA-HC/HC-Kiosk/assets/171157016/0dc193bf-9d77-4019-9a9d-495788564c18">
 
