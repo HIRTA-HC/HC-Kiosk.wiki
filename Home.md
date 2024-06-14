@@ -104,6 +104,8 @@ The [ViaAPI](https://developer.ridewithvia.com/) is used to book and manage ride
 Kiosk data is managed and stored within the MOD-Medicaid AWS environment described in the [MOD-Medicaid documentation](https://github.com/HIRTA-HC/MOD-Medicaid/wiki).
 
 ### User Interface
+![Kiosk login screen](https://github.com/HIRTA-HC/HC-Kiosk/assets/171157016/8f603719-9e4f-43b0-8b4f-4eb09d9c3ff7)
+*Login screen for Health Connector Kiosk*
 
 ## Tech Stack
 
