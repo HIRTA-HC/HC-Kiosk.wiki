@@ -13,7 +13,7 @@
   <p align="center">
     Documentation for Health Connector's Wayfinding Kiosk interface and backend.
     <br />
-    <a href="https://github.com/HIRTA-HC/hirta-kiosk"><strong>Explore the docs »</strong></a>
+    <a href="https://github.com/HIRTA-HC/HC-Kiosk"><strong>Explore the docs »</strong></a>
     <br />
   </p>
 </div>
