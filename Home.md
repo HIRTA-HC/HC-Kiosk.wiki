@@ -101,7 +101,7 @@ The [ViaAPI](https://developer.ridewithvia.com/) is used to book and manage ride
 
 ### Data Management & Storage
 
-The diagram below details how data is managed and stored in AWS.
+Kiosk data is managed and stored within the MOD-Medicaid AWS environment described in the [MOD-Medicaid documentation](https://github.com/HIRTA-HC/MOD-Medicaid/wiki).
 
 ### User Interface
 
