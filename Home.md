@@ -111,7 +111,9 @@ Kiosk data is managed and stored within the MOD-Medicaid AWS environment describ
 
 ## Tech Stack
 
-This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 16.1.1. To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI Overview and Command Reference](https://angular.io/cli) page.
+This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 16.1.0 and is compatible with Node.js versions 16.14.0 - 18.10.0.
+
+To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI Overview and Command Reference](https://angular.io/cli) page. For more information on Node.js compatibility, please reference the [Node.JS version compatibility table](https://angular.dev/reference/versions).
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
