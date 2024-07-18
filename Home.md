@@ -111,7 +111,7 @@ Kiosk data is managed and stored within the MOD-Medicaid AWS environment describ
 
 ## Tech Stack
 
-This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 16.1.1.
+This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 16.1.1. To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI Overview and Command Reference](https://angular.io/cli) page.
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
@@ -127,9 +127,6 @@ Run `ng generate component component-name` to generate a new component. You can 
 
 ### Build
 Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory.
-
-### Further help
-To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI Overview and Command Reference](https://angular.io/cli) page.
 
 ### Hardware
 
