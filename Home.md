@@ -65,7 +65,9 @@ The Heart of Iowa Regional Transit Agency (HIRTA) was awarded a Phase 2 agreemen
 
 Health Connector is an innovative solution that will address various bottlenecks associated with transportation access to healthcare for HIRTA communities. Some of these challenges are key reasons behind missed appointments or the unacceptable level of preventive or as-needed healthcare in the HIRTA service area. 
 
-The HIRTA Kiosk is an open-source product that allows patients to book transportation from a healthcare appointment through health connector and check on their ride status via a physical kiosk located within the healthcare facility. This product includes both a user interface and backend software that interfaces with HIRTA's transportation management system (MOD Platform TMS) API. The purpose of this product is to provide an alternative method for booking rides from a healthcare appointment for travelers that may not have access to the Health Connector application.
+The HIRTA Kiosk is an open-source product that allows patients to book transportation from a healthcare appointment through health connector and check on their ride status via a physical kiosk located within the healthcare facility. This product includes both a user interface and backend software that interfaces with HIRTA's transportation management system (MOD Platform TMS, also referred to as Via's Operations Center (VOC)) API. The purpose of this product is to provide an alternative method for booking rides from a healthcare appointment for travelers that may not have access to the Health Connector application.
+
+Further documentation on the design of this system and deployment will continue to be published on the [USDOT's ITS4US Publications webpage](https://its.dot.gov/its4us/htm/publications.htm) as development continues.
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
