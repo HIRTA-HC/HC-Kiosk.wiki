@@ -122,7 +122,7 @@ To get more help on the Angular CLI use `ng help` or go check out the [Angular C
 ### Software Environment
 
 ### Development server
-Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The application will automatically reload if you change any of the source files.
+Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The application will automatically reload if you change any of the source files. The server is configured to not accept requests except from kiosk.hirta.us. To successfully test this, a browser designed to ignore CORS should be used or a separate backend would need to be stood up without CORS. Otherwise, security exception of *.* or localhost would need to be added, although is not advised for security purposes.
 
 ### Code scaffolding
 Run `ng generate component component-name` to generate a new component. You can also use `ng generate directive|pipe|service|class|guard|interface|enum|module`.
