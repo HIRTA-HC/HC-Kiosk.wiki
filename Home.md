@@ -107,12 +107,12 @@ The [ViaAPI](https://developer.ridewithvia.com/) is used to book and manage ride
 
 ## Repo Contents
 
-- [Architecture](documentation/architecture.md) — how the pieces fit together
-- [Setup](documentation/setup.md) — get a local dev environment running
-- [Deployment](documentation/deployment.md) — deploy the CDK stack and publish the frontend
-- [Frontend](documentation/frontend.md) — Angular app structure and key flows
-- [Backend](documantation/backend.md) — Lambda handlers, API routes, and data storage
-- [User Guide](documentation/user-guide/README.md) — how kiosk operators and riders use the app
+- [Architecture](https://github.com/HIRTA-HC/HC-Kiosk/blob/main/documentation/architecture.md) — how the pieces fit together
+- [Setup](https://github.com/HIRTA-HC/HC-Kiosk/blob/main/documentation/setup.md) — get a local dev environment running
+- [Deployment](https://github.com/HIRTA-HC/HC-Kiosk/blob/main/documentation/deployment.md) — deploy the CDK stack and publish the frontend
+- [Frontend](https://github.com/HIRTA-HC/HC-Kiosk/blob/main/documentation/frontend.md) — Angular app structure and key flows
+- [Backend](https://github.com/HIRTA-HC/HC-Kiosk/blob/main/documentation/backend.md) — Lambda handlers, API routes, and data storage
+- [User Guide](https://github.com/HIRTA-HC/HC-Kiosk/blob/main/documentation/user-guide/README.md) — how kiosk operators and riders use the app
 
 ## Repo layout
 
@@ -123,7 +123,7 @@ The [ViaAPI](https://developer.ridewithvia.com/) is used to book and manage ride
 | `health_connector_cdk/` | AWS CDK stack definition |
 | `app.py` | CDK app entry point / environment selection |
 | `website/dist/` | Built frontend assets staged for S3 deployment |
-| `Kiosk_setup.txt` | Original raw setup notes (superseded by [setup.md](documentation/setup.md)) |
+| `Kiosk_setup.txt` | Original raw setup notes (superseded by [setup.md](https://github.com/HIRTA-HC/HC-Kiosk/blob/main/documentation/setup.md)) |
 
 ## Reference Links
 
