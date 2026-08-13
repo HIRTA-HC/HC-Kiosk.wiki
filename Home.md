@@ -98,10 +98,6 @@ The [ViaAPI](https://developer.ridewithvia.com/) is used to book and manage ride
 3. Provide secure URL for webhooks to receive status change updates and set up a listener port for the URL.
 4. Get access to the VOC for testing API calls and status updates.
 
-### Data Management & Storage
-
-Kiosk data is managed and stored within the MOD-Medicaid AWS environment described in the [MOD-Medicaid documentation](https://github.com/HIRTA-HC/MOD-Medicaid/wiki).
-
 ### User Interface
 <img width="956" alt="Welcome_Page" src="https://github.com/HIRTA-HC/HC-Kiosk/assets/171157016/1c21004f-3df4-470a-a444-d17ce5dce687">
 *Health Connector kiosk welcome page where a rider can book a ride or check a ride status*
@@ -109,7 +105,7 @@ Kiosk data is managed and stored within the MOD-Medicaid AWS environment describ
 ![Kiosk login screen](https://github.com/HIRTA-HC/HC-Kiosk/assets/171157016/8f603719-9e4f-43b0-8b4f-4eb09d9c3ff7)
 *Book trip login screen for Health Connector Kiosk*
 
-## Contents
+## Repo Contents
 
 - [Architecture](architecture.md) — how the pieces fit together
 - [Setup](setup.md) — get a local dev environment running
